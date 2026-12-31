@@ -1,0 +1,114 @@
+{
+	"name": "Goticus Widgets",
+	"variables": {
+		"black": "#000000",
+		"red": "#FF1F1F",
+		"text": "#FF4040",
+		"bright": "#FFC9C2",
+		"dim": "#D43636",
+		"faint": "#8F1D1D",
+		"mute": "#B02A2A",
+		"line": "#6B0F0F",
+		"coral": "#FF7A52",
+		"salmon": "#FF9E8F",
+		"amber": "#FFA45C",
+		"pale": "#FFE0DB",
+		"deep": "#E01010",
+		"comment": "#B85050",
+		"string": "#FFBDB3",
+		"keyword": "#FF1A1A",
+		"param": "#FF7070",
+		"punct": "#E05050"
+	},
+	"globals": {
+		"background": "var(black)",
+		"foreground": "var(text)",
+		"caret": "var(red)",
+		"invisibles": "var(line)",
+		"selection": "#5C0000",
+		"selection_border": "var(red)",
+		"selection_border_width": "1",
+		"inactive_selection": "#330000",
+		"inactive_selection_border": "var(faint)",
+		"brackets_options": "underline",
+		"brackets_foreground": "var(bright)",
+		"accent": "var(red)",
+		"line_highlight": "transparent"
+	},
+	"rules": [
+		{
+			"name": "Comments",
+			"scope": "comment, punctuation.definition.comment",
+			"foreground": "var(comment)",
+			"font_style": "italic"
+		},
+		{
+			"name": "Doc tags",
+			"scope": "comment keyword, comment storage, comment variable, comment entity.name.tag",
+			"foreground": "var(param)",
+			"font_style": "italic"
+		},
+		{
+			"name": "Punctuation",
+			"scope": "punctuation, meta.brace",
+			"foreground": "var(punct)"
+		},
+		{
+			"name": "Operators",
+			"scope": "keyword.operator",
+			"foreground": "var(red)"
+		},
+		{
+			"name": "Keywords",
+			"scope": "keyword, storage.modifier, keyword.control, keyword.declaration",
+			"foreground": "var(keyword)",
+			"font_style": "bold"
+		},
+		{
+			"name": "Word operators",
+			"scope": "keyword.operator",
+			"foreground": "var(red)",
+			"font_style": ""
+		},
+		{
+			"name": "Storage types",
+			"scope": "storage.type, support.type",
+			"foreground": "var(coral)"
+		},
+		{
+			"name": "Strings",
+			"scope": "string, punctuation.definition.string, meta.string",
+			"foreground": "var(string)"
+		},
+		{
+			"name": "Mapping keys",
+			"scope": "meta.mapping.key string, meta.mapping.key.json string, entity.name.tag.yaml, meta.mapping.key.toml",
+			"foreground": "var(text)"
+		},
+		{
+			"name": "Interpolation",
+			"scope": "meta.interpolation, meta.template.expression, string source",
+			"foreground": "var(text)"
+		},
+		{
+			"name": "Escapes",
+			"scope": "constant.character.escape, constant.other.placeholder",
+			"foreground": "var(pale)"
+		},
+		{
+			"name": "Regexp",
+			"scope": "string.regexp, constant.other.character-class",
+			"foreground": "var(amber)"
+		},
+		{
+			"name": "Numbers",
+			"scope": "constant.numeric",
+			"foreground": "var(amber)"
+		},
+		{
+			"name": "Constants",
+			"scope": "constant.language, constant.other, support.constant, variable.other.constant, constant.character - constant.character.escape",
+			"foreground": "var(amber)"
+		}
+	]
+}
