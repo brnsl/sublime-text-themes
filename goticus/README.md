@@ -1,4 +1,9 @@
-# Goticus: source
+# Sublime Text Theme: Goticus
+
+![](goticus.png)
+
+
+## Build
 
     python3 -m pip install resvg-py
     python3 build.py
