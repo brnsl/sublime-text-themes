@@ -2,4 +2,4 @@
 
 ![](goticus/goticus.png)
 
-![Goticus](goticus)
+[Goticus](goticus)
